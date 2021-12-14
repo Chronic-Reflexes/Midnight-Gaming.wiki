@@ -1,1 +1,0 @@
-Welcome to the Midnight Wiki! Where you can find different information on how to play our servers to their fullest extent
